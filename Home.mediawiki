@@ -1,0 +1,3 @@
+Welcome everyone! Hope you enjoy my website. If you are new to the application of mine, please refer to the readme documentation. There you will find instructions on how to install and upload to an application server. REMEMBER! That you cannot use PHP versions of this application on you computer. They only run in the server! Also, a good IDE to use is https://ide.atom.io/.
+
+Enjoy, and please post any problems or updates you may make!
